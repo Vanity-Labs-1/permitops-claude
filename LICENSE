@@ -1,15 +1,15 @@
-PermitOps Plugin Free-Use License
+Streetbinder Plugin Free-Use License
 License identifier: LicenseRef-PermitOps-Free-Use
 Copyright (c) 2026 Vanity Labs LLC. All rights reserved except as granted below.
 
 1. Scope. This license applies only to the plugin files in this repository.
-It does not license the PermitOps application, server, service, customer data,
+It does not license the Streetbinder application, server, service, customer data,
 or any other software, and grants no rights in trademarks or branding.
 
 2. Free use. You may download, copy, install, and use the plugin without a
 plugin license fee for your own purposes or your organization's internal use.
 You may modify your copies for those purposes and retain backup copies.
-Access to the hosted PermitOps service requires a separate eligible account
+Access to the hosted Streetbinder service requires a separate eligible account
 and remains subject to that service's terms and any subscription charges.
 
 3. Restricted redistribution. You may not sell, publish, redistribute,
@@ -31,4 +31,4 @@ VANITY LABS LLC IS NOT LIABLE FOR DAMAGES ARISING FROM USE OF THE PLUGIN.
 6. Termination. This permission ends if you violate this license. On termination,
 stop using and distributing the plugin and remove copies under your control.
 
-For redistribution permission or support: https://www.permitops.com/support
+For redistribution permission or support: https://www.streetbinder.com/support
