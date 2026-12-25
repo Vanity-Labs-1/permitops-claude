@@ -1,5 +1,10 @@
 # Releases
 
+## 0.4.1
+
+- PermitOps is now Streetbinder. Names, descriptions and links in the package use the new name.
+- The plugin ID, marketplace ID, OAuth scopes and hosted MCP URL are unchanged, so existing installs and connections keep working.
+
 ## 0.4.0
 
 - Adds the Codex package: `.codex-plugin/plugin.json`, `.codex-mcp.json`, a Codex marketplace entry, and skill UI metadata.
